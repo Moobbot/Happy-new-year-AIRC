@@ -81,7 +81,7 @@ export const HUMAN_PILLARS: PillarItem[] = [
     title: 'Đội Ngũ Kỹ Sư Công Nghệ',
     description:
       'Lực lượng nòng cốt hiện thực hóa thuật toán thành sản phẩm thực chiến — chuyển dịch mạnh mẽ từ project-based sang product-based và AI services.',
-    highlights: ['AIRC-VL “Make in Viet Nam”', 'Digital Twin Y tế & Camera AI', 'AI Tutor, Agentic AI & DataOps'],
+    highlights: ['AIRC-VL “Made in Vietnam”', 'Digital Twin Y tế & Camera AI', 'AI Tutor, Agentic AI & DataOps'],
   },
   {
     id: 'phd-fellows',
@@ -117,7 +117,7 @@ export const OFFICIAL_ARTICLES = [
     source: 'Viện CNTT — ĐHQGHN (iti.vnu.edu.vn)',
     title: 'Thành lập Trung tâm Nghiên cứu tiên tiến quốc tế về Trí tuệ nhân tạo ứng dụng (AIRC)',
     excerpt:
-      'Công bố Quyết định thành lập AIRC trên cơ sở phát triển Phòng CN Đa phương tiện & Thực tại ảo và Nhóm NCM AI 4.0, bổ nhiệm PGS.TS Lê Hoàng Sơn giữ chức Giám đốc Trung tâm.',
+      'Công bố Quyết định thành lập AIRC trên cơ sở phát triển Phòng Công nghệ Đa phương tiện & Thực tại ảo và Nhóm NCM AI 4.0, bổ nhiệm PGS.TS. Lê Hoàng Sơn giữ chức Giám đốc Trung tâm.',
     url: AIRC_PROFILE.links.itiFoundingArticle,
   },
   {

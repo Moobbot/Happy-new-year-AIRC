@@ -10,7 +10,7 @@ export interface SeminarVideo {
 }
 
 export const VSEMINAR_CHANNEL = {
-  name: 'V- Seminar',
+  name: 'V-Seminar',
   handle: '@v-seminar9631',
   url: 'https://www.youtube.com/@v-seminar9631',
   videoCount: '278+',
@@ -50,7 +50,7 @@ export const VSEMINAR_VIDEOS: SeminarVideo[] = [
     duration: '06:57',
     dateLabel: '01/2026',
     description:
-      'Nhìn lại những thành tựu nổi bật năm 2025 (Make in Viet Nam, ICTA 2025, Báo cáo AI Việt Nam) và tầm nhìn năm 2026.',
+      'Nhìn lại những thành tựu nổi bật năm 2025 (Made in Vietnam, ICTA 2025, Báo cáo AI Việt Nam) và tầm nhìn năm 2026.',
   },
   {
     id: 'vtv1-nq57',
@@ -95,7 +95,7 @@ export const VSEMINAR_VIDEOS: SeminarVideo[] = [
   {
     id: 'icngc-2026-keynote',
     youtubeId: 'c5pOzKRyuR8',
-    title: 'ICNGC 2026 — PGS.TS Lê Hoàng Sơn: Trí tuệ đa phương thức và Bản sao số tác nhân',
+    title: 'ICNGC 2026 — PGS.TS. Lê Hoàng Sơn: Trí tuệ đa phương thức và Bản sao số tác nhân',
     category: 'Hội nghị & Quốc tế',
     duration: '31:00',
     dateLabel: '26/11/2026',
