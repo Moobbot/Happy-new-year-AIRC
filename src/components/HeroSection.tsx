@@ -72,6 +72,34 @@ export function HeroSection({ fireworksRef }: HeroSectionProps) {
       onClick={handleHeroClick}
       className="relative min-h-screen velvet-sky text-[#FAF6F0] flex flex-col justify-center overflow-hidden pt-24 pb-16 cursor-crosshair"
     >
+      {/* Festive 2027 AIRC Lunar New Year Logo Background Layer */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none select-none absolute inset-0 flex items-center justify-center overflow-hidden"
+      >
+        {/* Warm champagne backlight so maroon ring, peach blossoms & 2027 calligraphy glow richly */}
+        <div
+          className="absolute w-[1150px] h-[760px] rounded-full blur-3xl opacity-75"
+          style={{
+            background:
+              'radial-gradient(ellipse at center, rgba(252, 242, 224, 0.24) 0%, rgba(212, 175, 55, 0.14) 42%, rgba(127, 43, 40, 0.08) 68%, transparent 78%)',
+          }}
+        />
+        <img
+          src="./images/logo-airc-2027.png"
+          alt=""
+          className="relative w-[108%] sm:w-[92%] max-w-[1220px] max-h-[86vh] object-contain opacity-[0.28] sm:opacity-[0.34] drop-shadow-[0_0_38px_rgba(243,220,155,0.28)]"
+        />
+        {/* Gentle dark radial vignette to guarantee razor-sharp foreground text legibility */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              'radial-gradient(ellipse 62% 54% at 50% 48%, rgba(22, 7, 8, 0.42) 0%, rgba(22, 7, 8, 0.22) 60%, rgba(22, 7, 8, 0.55) 100%)',
+          }}
+        />
+      </div>
+
       <FireworksCanvas ref={fireworksRef} />
 
       {/* Subtle architectural lantern rings */}

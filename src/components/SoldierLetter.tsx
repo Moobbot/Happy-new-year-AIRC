@@ -50,7 +50,7 @@ export function SoldierLetter() {
               <h3 className="mt-1 font-serif text-base font-bold text-white">
                 {m.title}
               </h3>
-              <p className="mt-1.5 text-xs text-[#FAF6F0]/75 leading-relaxed">
+              <p className="mt-1.5 text-xs text-[#FAF6F0]/75 leading-relaxed text-justify">
                 {m.description}
               </p>
             </motion.div>
@@ -157,7 +157,7 @@ export function SoldierLetter() {
                     {PERSONAL_LETTER.salutation}
                   </p>
 
-                  <div className="mt-5 space-y-4 text-sm sm:text-[16px] text-[#352526] leading-[1.85]">
+                  <div className="mt-5 space-y-4 text-sm sm:text-[16px] text-[#352526] leading-[1.85] text-justify">
                     {PERSONAL_LETTER.paragraphs.map((para, i) => (
                       <p key={i}>{para}</p>
                     ))}
