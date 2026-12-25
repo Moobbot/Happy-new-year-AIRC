@@ -1,0 +1,23 @@
+Lược sử AIRC: Giai đoạn III (2020-2024) - Đi vào chiều sâu với công nghệ AI tạo sinh hướng dịch vụ (AI services) và chuyển từ mô hình project based thành product based
+
+Nghiên cứu về AI trải qua nhiều giai đoạn khác nhau.
+
+Giai đoạn I (2007 - 2014): các nghiên cứu thường tập trung về Tính toán mềm (Fuzzy Logic, Evolutionary/Memetic Computing, Neural Net,..).
+
+Giai đoạn II (2015 - 2019): các nghiên cứu tập trung về Deep Learning, Knowledge Graph, Knowledge Based Systems,.. ;
+
+Giai đoạn III (2020-2024+): tập trung phát triển các kỹ thuật về xử lý Multimodal, Big Data, LLMs/SLMs, Digital Twins.
+
+Trung tâm AIRC kế thừa thành quả nhóm nghiên cứu mạnh AI 4.0 thời kỳ đầu 2020-2023 tập trung vào ứng dụng Trí tuệ nhân tạo trong Y tế thông minh (AI for HIS/LIS/PACS/IOT..) theo 03 trụ cột tại Viện CNTT là: AI, Vi mạch bán dẫn, và An toàn thông tin, tiến dần đến Multimodal Multimedia AI (Visual Captioning, VQA, Multitasking models, DataOps/MLOps..) với 02 đề tài trọng điểm cấp ĐHQGHN và 01 đề tài NAFOSTED hỗ trợ nhóm kinh phí triển khai.
+
+Tháng 11/2023 đánh dấu bước chuyển mình mạnh mẽ khi nhóm nghiên cứu mạnh AI 4.0 tích hợp cùng các kỹ sư phòng Công nghệ Đa phương tiện và Thực tại ảo thành lập trung tâm AIRC với 03 trụ cột: Công nghệ Tiên tiến + Chuyên gia Quốc tế + Làm AI Ứng dụng.
+
+Nhiều kỹ sư đã tham gia từ những ngày đầu và là trụ cột trong các sản phẩm công nghệ tại AIRC như KS. Ngô Tâm, KS. Đức Anh, Chu Phạm Đình Tú, Hoàng Đức Trung, Phùng Hồng Quân, Nguyễn Hải Nam, Hồ Hiển Vinh,... cùng hơn 80 thành viên / cựu sinh viên tham gia làm việc tại AIRC cả trong nước và quốc tế suốt 2 năm 2023 - 2024 hăng say triển khai các công nghệ về Smart Travel, Recommender Systems, Smart Surveillance, Smart BI, DataOps, AI Vision, VQA,.. tại cả không gian nghiên cứu ở E3 Xuân Thủy và VNU RMIT Innovation Hub Hòa Lạc.
+
+Cũng giai đoạn 2020 - 2023 mặc dù gặp nhiều khó khăn do COVID 19 và các vấn đề khác, AIRC tự hào có 12 Tiến sĩ tốt nghiệp theo các chủ đề hiện đại về AI ứng dụng tạo thành cộng đồng chuyên gia mạnh, tiêu biểu như: TS. Lê Minh Tuấn, TS. Phạm Hải Sơn, TS. Phùng Thế Huân, TS. Cù Kim Long, TS. Lê Trường Giang, TS. Trần Thanh Đại, TS. Mai Giang Thanh, TS. Triệu Thu Hương. Đây là nhóm TS rồng vàng. Ngoài ra có các thực tập sinh sau tiến sĩ từ nước ngoài đến tham gia nghiên cứu như: TS. Raghvendra Kumar, TS. Rohit Sharma, TS. Adela Fargan,... tham gia dưới sự hướng dẫn chung với các thầy chuyên gia như GS Vũ Đức Thi, PGS Nguyễn Long Giang, PGS Phạm Văn Hải, PGS Hoàng Việt Long và nhiều chuyên gia khác tạo thành cộng đồng các nhà khoa học vững bền.
+
+Trung tâm AIRC tham gia mạnh mẽ vào các diễn đàn lớn, góp tiếng nói và ảnh hưởng vào tiến trình phát triển AI tại Việt Nam như tại Vinfuture Webinar Talk Series 2024, Diễn đàn Samsung MSF 2024, Worldbank AI 2024 và các talk chuyên sâu cho các Sở tại các tỉnh. Đồng thời giai đoạn này AIRC tham gia tổ chức các hội thảo quốc tế về AI trong Y tế thông minh với ĐH Yuntech, và các ĐH lớn trên thế giới.
+
+Giá trị cốt lõi trong triết lí của AIRC là con người chuyên sâu (Tinh không cần Đông)_
+
+Chính vì vậy dù khởi đầu rất khó khăn do vận hành theo cơ chế tự chủ, tự chịu trách nhiệm nhưng với sự đồng hành của các thành viên, trung tâm AIRC đã từng bước khẳng định chỗ đứng trên các diễn đàn lớn và đóng góp vào sự phát triển chung của AI tại Việt Nam (AI4VN).

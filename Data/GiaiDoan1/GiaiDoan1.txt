@@ -1,0 +1,6 @@
+Lược sử AIRC: Giai đoạn I (2007-2014) - SGIS HPC
+Trung tâm AIRC bắt nguồn từ nhóm nghiên cứu về công nghệ tính toán hiệu năng cao (High Performance Computing - HPC) và công nghệ thông tin địa lý (GIS) tại trường ĐHKHTN.
+AIRC đã tham gia triển khai nhiều sản phẩm và dự án liên quan đến các mô hình dự báo thời tiết và cảnh báo sạt lở, quản lý lâm nghiệp, hệ thống GIS 2D/3D quy hoạch mạng lưới viễn thông tại Bolzano, Italy và nhiều dự án khác với các công nghệ phân tích không gian (spatial analysis) tích hợp tính toán hiệu năng cao. 
+Nhiều chuyên gia và doanh nghiệp quốc tế đã tham gia đồng hành trong thời gian này như Parsec Italy, UK... 
+Nhiều thành viên AIRC trong giai đoạn này hiện tại đã tốt nghiệp tiến sĩ hoặc đóng vai trò quan trọng tại các doanh nghiệp như: TS. Phạm Huy Thông (ĐH Công Nghiệp), TS. Nguyễn Thọ Thông (ĐH Thủy Lợi), KS. Trương Chí Cường (CEO MICVIET), ThS. Trần Thị Kim Dung (SGIS, GeoImage Canada), ThS. Nguyễn Duy Linh, Nguyễn Đình Nhật, TS. Nguyễn Quốc Huy (Khoa Địa lý, ĐHKHTN),...
+Tự hào với sứ mệnh dẫn dắt và đào tạo chất lượng cao.

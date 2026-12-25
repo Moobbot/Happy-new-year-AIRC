@@ -1,0 +1,14 @@
+Lược sử AIRC: Giai đoạn II (2015-2019) - Công nghệ tri thức AI+
+
+Trung tâm AIRC có bước chuyển mình quan trọng trong giai đoạn này với sự xuất hiện của các nghiên cứu sinh và cao học xuất sắc, tập trung xây dựng các phương pháp tính toán mềm (Soft Computing) trong các lĩnh vực về Y tế thông minh (Smart Medicine), Chính phủ điện tử (E-Government), Khai thác dữ liệu lớn (Big Data Mining).
+
+AIRC đã tham gia phối hợp triển khai các nhiệm vụ Y tế Tây Bắc sử dụng công nghệ IoT, hệ thống AI hỗ trợ chẩn đoán các bệnh răng miệng thường gặp, xây dựng bộ chỉ số đô thị Việt Nam với World Bank và Bộ Xây dựng, hệ thống AI GIS hỗ trợ tuyển sinh, sản phẩm Carewatch với EU hỗ trợ giám sát người già tại trại dưỡng lão, và nhiều sản phẩm phân tích cảm xúc và thị giác máy tính...
+
+Nhiều nghiên cứu sinh đã tốt nghiệp hoặc bắt đầu triển khai phần lớn nghiên cứu trong giai đoạn này. Một số nghiên cứu sinh đã được đi trao đổi tại Châu Âu và Châu Á theo chương trình ERAMUS tạo danh tiếng tốt cho LAB nghiên cứu như: TS. Đặng Thanh Hải (ĐH Đà Lạt), TS. Trần Mạnh Tuấn (ĐH Thủy Lợi), TS. Phạm Minh Chuẩn (ĐH SPKT Hưng Yên), TS. Louati Amal (Sfax University, Tunisia), TS. Phạm Huy Thông, TS. Lương Hồng Lan (ĐH Công Nghiệp), TS. Roãn Thị Ngân (ĐH Xây dựng), TS. Nguyễn Thọ Thông (ĐH Thủy Lợi), NCS Cù Nguyên Giáp (ĐH Thương Mại). Đặc biệt giai đoạn này AIRC tiếp nhận các ứng viên sau tiến sĩ như TS. Raghvendra Kumar, TS. Rohit Sharma (SRM University, India) tham gia nghiên cứu để tạo ra các sản phẩm AI chất lượng.
+
+Giai đoạn này, AIRC tham gia mạnh mẽ vào đề án phát triển Chính phủ điện tử 2.0 với các đoàn công tác từ VPCP, Bộ TTTT, World Bank, và nhiều tổ chức quan trọng khác.
+
+Trung tâm cũng đóng vai trò quan trọng trong tổ chức các hội thảo về Y tế thông minh 2019 tại Viện CNTT và KSE 2019 tại Trường ĐH Sư phạm Đà Nẵng mời được rất nhiều chuyên gia quốc tế tham dự. Các thành viên của AIRC được mời đi báo cáo nhiều diễn đàn quan trọng quốc gia và quốc tế như tại Hội nghị ứng dụng Toán học 2015, NICS 16', IEEE FUZZ 17', AI4LIFE 18', ICMTE 19', Taipei 19',...
+
+AIRC đã khẳng định được danh tiếng trong giai đoạn này về nghiên cứu và phát triển ứng dụng AI trong một số lĩnh vực cũng như đào tạo các chuyên gia xuất sắc về AI cho cộng đồng CNTT.
+#AIRC #ITI #VNU

@@ -1,0 +1,16 @@
+Lược sử AIRC: Giai đoạn IV (2025-2026) - Khẳng định vị thế, Bứt phá Quốc tế & Dẫn dắt AI Ứng dụng Quốc gia
+
+Bước qua cột mốc thành lập, giai đoạn 2025–2026 chứng kiến sự bứt phá mạnh mẽ của Trung tâm AIRC với phương châm "Tiên tiến + Quốc tế + Ứng dụng", đồng hành cùng Nghị quyết 57-NQ/TW của Bộ Chính trị và vươn mình đóng vai trò hạt nhân trong hệ sinh thái AI quốc gia.
+
+Năm 2025 — "Đảm nhận trọng trách lớn – Bứt phá – Phát triển":
+- Xuất hiện trên VTV1 với phóng sự "Đột phá với Nghị quyết 57 – AIRC" và phim tài liệu "Phép tính AI"; công bố 35 bài báo WoS/Scopus (tiêu biểu SCIE Q1 trên PLOS ONE về chẩn đoán ung thư đại trực tràng) cùng 04 tân Tiến sĩ bảo vệ thành công (TS. Cù Nguyên Giáp, TS. Nguyễn Hoàng Việt, TS. Mai Hà Thi, TS.BS Đỗ Hoàng Việt).
+- Hệ thống hỏi đáp trực quan tiếng Việt AIRC-VL (SigLIP2 + Qwen2.5, huấn luyện trên 3 triệu hội thoại tiếng Việt) lọt danh mục 32 sản phẩm KHCN "Make in Viet Nam" của Bộ KH&CN (05/2025).
+- Khởi động Joint Lab AITA (AIRC – ICTU Thái Nguyên), tham gia Liên minh LAB AI Ứng dụng (LM-AI), gia nhập Mạng lưới AI Y tế Toàn cầu (GRN & CoP) cùng Bộ Y tế, HealthAI, WHO, UNICEF, World Bank (10/2025).
+- Đăng cai tổ chức thành công Hội nghị Quốc tế ICTA 2025 tại ĐHQGHN (~400 bài nộp, 172 bài xuất bản LNNS Springer), tham gia IEEE ISCIT 2025, VNICT 2025, EAI GOODTECHS 2025; đón GS. Guy Nagels (Bỉ) & GS. Vassilis C. Gerogiannis (Hy Lạp).
+- Chủ trì biên soạn và công bố Báo cáo thường niên Trí tuệ nhân tạo Việt Nam 2025 (30–31/12/2025).
+
+Năm 2026 — "Năm của BỨT PHÁ":
+- Trở thành đơn vị tiên phong Mạng lưới AI Y tế có trách nhiệm Việt Nam (V-RHAIN), đề xuất Khung dữ liệu AI Y tế Quốc gia (NHDF 2026–2030) và Bộ tiêu chí tham chiếu AI Y tế cùng Bộ Y tế, VNPT IT & Wolters Kluwer.
+- Bứt phá 4 mũi nhọn sản phẩm: Bản sao số Y tế (Prescriptive Digital Twin) trình diễn tại Hội thảo Chuyển đổi số Y tế Việt Nam 2026, Agentic AI & AI Tutor cá nhân hóa trong giáo dục, Camera AI đa camera thời gian thực, và VNU-R / Quang phổ Raman AI y sinh.
+- Tiếp nối chuỗi 03 tân Tiến sĩ mới (tiêu biểu TS. Michael Omar – Nigeria); hợp tác quốc tế sâu rộng với WASP Thụy Điển tại NIC, KIST Hàn Quốc, ĐH Giáo dục Hồng Kông (EdUHK), AIRC–Ấn Độ (mô hình TARA), trao đổi kỹ sư tại CITI–NTUST Đài Loan, đón thực tập sinh quốc tế từ Pháp (Micipssa Djaroun), Đài Loan (ĐH Tamkang) và chúc mừng các cựu thành viên tỏa sáng quốc tế: Lê Trọng Minh (thực tập tại Coordinated Science Lab, University of Illinois – Hoa Kỳ), Tuấn Khôi (theo học tại York University – Canada), Oni (học bổng Thạc sĩ tại JAIST – Nhật Bản) và Phạm Quốc Bảo (thủ khoa Fordham University, MSBA Columbia University – Hoa Kỳ).
+- Khép lại năm 2026 bằng ICNGC 2026, ICTA 2026 Hải Phòng, chương trình tập huấn AI Y tế cơ sở tỉnh Lâm Đồng cùng Bộ Y tế & ADB (15–16/12/2026) và Hội thảo AI trong Giáo dục Đại học tại ĐH Luật HN CS Bắc Ninh (17/12/2026), tạo đà vững chắc hướng tới Xuân Đinh Mùi 2027 và dấu mốc 20 năm hình thành (2007–2027).

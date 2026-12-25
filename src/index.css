@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-airc-maroon: #7F2B28;
+  --color-airc-maroon-deep: #5A1B19;
+  --color-airc-velvet: #2A0D0E;
+  --color-airc-night: #160708;
+  --color-airc-gold: #D4AF37;
+  --color-airc-gold-light: #F3DC9B;
+  --color-airc-lantern: #C93B2B;
+  --color-airc-ivory: #FAF6F0;
+  --color-airc-parchment: #F1E8DA;
+  --color-airc-ink: #241617;
+  --color-airc-muted: #665152;
+  --color-soldier-olive: #4E5E42;
+  --color-soldier-olive-light: #899D77;
+
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-airc-ivory);
+    color: var(--color-airc-ink);
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Subtle traditional silk-paper grain */
+.paper-texture {
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 80% 80%, rgba(127, 43, 40, 0.06) 0%, transparent 48%),
+    linear-gradient(180deg, #FAF6F0 0%, #F4ECE0 100%);
+}
+
+/* Velvet night radial glow for festive sections */
+.velvet-sky {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 15%, rgba(127, 43, 40, 0.42) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 45% at 85% 85%, rgba(212, 175, 55, 0.14) 0%, transparent 60%),
+    linear-gradient(180deg, #160708 0%, #240B0C 55%, #160708 100%);
+}
+
+/* Soldier letter warm lantern dusk background */
+.soldier-dusk {
+  background:
+    radial-gradient(ellipse 65% 55% at 15% 20%, rgba(78, 94, 66, 0.32) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 85% 75%, rgba(212, 175, 55, 0.16) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 45% at 50% 50%, rgba(127, 43, 40, 0.25) 0%, transparent 70%),
+    linear-gradient(180deg, #150C0B 0%, #1F1512 50%, #160909 100%);
+}
+
+/* Hexagon clip path inspired by Room 507 E3 wall mosaic */
+.clip-hex {
+  clip-path: polygon(25% 6.7%, 75% 6.7%, 100% 50%, 75% 93.3%, 25% 93.3%, 0% 50%);
+}
+
+.clip-hex-vertical {
+  clip-path: polygon(50% 0%, 93.3% 25%, 93.3% 75%, 50% 100%, 6.7% 75%, 6.7% 25%);
+}
+
+/* Gold shimmer text */
+.text-gold-gradient {
+  background: linear-gradient(125deg, #F6E2A5 0%, #D4AF37 45%, #FFF1C2 65%, #B88A24 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EFE6D8;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(127, 43, 40, 0.45);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(127, 43, 40, 0.75);
+}
